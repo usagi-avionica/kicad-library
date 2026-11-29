@@ -70,7 +70,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" " C0603C472F5GACAUTO"
+		(property "Manufacturer Part Number" "C0603C472F5GACAUTO"
 			(at 0 -19.05 0)
 			(show_name yes)
 			(do_not_autoplace no)
