@@ -70,7 +70,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" " CRCW060360R4FKEAHP"
+		(property "Manufacturer Part Number" "CRCW060360R4FKEAHP"
 			(at 0 -19.05 0)
 			(show_name yes)
 			(do_not_autoplace no)
