@@ -70,7 +70,7 @@
 				)
 			)
 		)
-		(property "Manufacturer Part Number" "C0805C225K4RECAUTO"
+		(property "Manufacturer Part Number" "C0805C105J3RECAUTO"
 			(at 0 -19.05 0)
 			(show_name yes)
 			(do_not_autoplace no)
