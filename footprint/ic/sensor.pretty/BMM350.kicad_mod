@@ -1,0 +1,179 @@
+(footprint "BMM350"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -0.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(hide yes)
+		(uuid "5efdf8c6-9d3c-41e0-ba8f-89d2a23fe7fd")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Value" "BMM350"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "32e0f956-b79e-4828-8da6-3b575a29c2b2")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "13a892ce-c89d-4809-8029-128a5aaeda50")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e03b6a6b-d5ce-4d3e-b6a5-514902adb5fe")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_rect
+		(start -0.89 -0.89)
+		(end 0.89 0.89)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "c495c573-4583-4e94-b37c-79a4fcd47ba3")
+	)
+	(fp_rect
+		(start -0.64 -0.64)
+		(end 0.64 0.64)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "8b2a0f57-d35b-4000-aa98-95ff3a03f47c")
+	)
+	(fp_circle
+		(center -0.762 -0.762)
+		(end -0.6985 -0.762)
+		(stroke
+			(width 0)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "85f0eb8a-6c73-48a5-9a88-a23f6050f84c")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "175977e8-5ba3-417a-9aa6-357007abb374")
+		(effects
+			(font
+				(size 0.15 0.15)
+			)
+		)
+	)
+	(pad "A1" smd circle
+		(at -0.4 -0.4)
+		(size 0.22 0.22)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.04)
+		(uuid "9193f09c-34e9-4215-a0b5-e65668add51c")
+	)
+	(pad "A2" smd circle
+		(at 0 -0.4)
+		(size 0.22 0.22)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.04)
+		(uuid "17b6ef47-4dfe-47d4-a9c1-890e2fcef57e")
+	)
+	(pad "A3" smd circle
+		(at 0.4 -0.4)
+		(size 0.22 0.22)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.04)
+		(uuid "923bd3e3-2743-412d-8977-45b326ac1912")
+	)
+	(pad "B1" smd circle
+		(at -0.4 0)
+		(size 0.22 0.22)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.04)
+		(uuid "c310d4ee-441e-4587-b98f-7f4beb8d8e7d")
+	)
+	(pad "B2" smd circle
+		(at 0 0)
+		(size 0.22 0.22)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.04)
+		(uuid "d0e0543c-4955-4978-951c-98c45f326768")
+	)
+	(pad "B3" smd circle
+		(at 0.4 0)
+		(size 0.22 0.22)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.04)
+		(uuid "13d0f4b8-d8d0-42e8-8b8d-92942899c8e8")
+	)
+	(pad "C1" smd circle
+		(at -0.4 0.4)
+		(size 0.22 0.22)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.04)
+		(uuid "46edac28-269c-49b7-a1bd-9ef3cfe43e04")
+	)
+	(pad "C2" smd circle
+		(at 0 0.4)
+		(size 0.22 0.22)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.04)
+		(uuid "c97b1fb0-8cc6-4311-bee0-e888d179e13f")
+	)
+	(pad "C3" smd circle
+		(at 0.4 0.4)
+		(size 0.22 0.22)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(solder_mask_margin 0.04)
+		(uuid "65915c49-6e0a-40aa-a97d-a3cc3cc2ea97")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/library/model/ic/sensor/BMM350.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -90 -0 -0)
+		)
+	)
+)
